@@ -1,8 +1,8 @@
 {
-  "ranAt": "2026-12-22T03:38:52.211Z",
-  "today": "2026-12-22",
+  "ranAt": "2026-12-23T03:01:13.510Z",
+  "today": "2026-12-23",
   "newVolumes": [
-    "ブルーピリオド 20巻（2026-12-22）"
+    "星旅少年 -Planetarium ghost travel- 7巻（2026-12-23）"
   ],
   "titles": [
     {
@@ -113,8 +113,8 @@
       "nd": null,
       "nc": "未定",
       "before": {
-        "latest": 19,
-        "nd": "2026-12-22"
+        "latest": 20,
+        "nd": null
       }
     },
     {
@@ -170,7 +170,7 @@
       "nc": "確定",
       "before": {
         "latest": 7,
-        "nd": "2027-02-05"
+        "nd": "2027-03-05"
       }
     },
     {
@@ -317,11 +317,11 @@
       "t": "星旅少年 -Planetarium ghost travel-",
       "status": "ok",
       "matched": 7,
-      "latest": 6,
-      "ld": "2026-01-23",
-      "next": 7,
-      "nd": "2026-12-23",
-      "nc": "確定",
+      "latest": 7,
+      "ld": "2026-12-23",
+      "next": 8,
+      "nd": null,
+      "nc": "未定",
       "before": {
         "latest": 6,
         "nd": "2026-12-23"
