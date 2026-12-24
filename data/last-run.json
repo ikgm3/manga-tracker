@@ -1,9 +1,7 @@
 {
-  "ranAt": "2026-12-23T03:01:13.510Z",
-  "today": "2026-12-23",
-  "newVolumes": [
-    "星旅少年 -Planetarium ghost travel- 7巻（2026-12-23）"
-  ],
+  "ranAt": "2026-12-24T02:59:43.469Z",
+  "today": "2026-12-24",
+  "newVolumes": [],
   "titles": [
     {
       "t": "魔入りました！入間くん",
@@ -323,8 +321,8 @@
       "nd": null,
       "nc": "未定",
       "before": {
-        "latest": 6,
-        "nd": "2026-12-23"
+        "latest": 7,
+        "nd": null
       }
     },
     {
